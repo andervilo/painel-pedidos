@@ -1,0 +1,12 @@
+[
+  { "id": 1001, "customerName": "Maria Silva", "totalValue": 249.90, "status": "Pendente" },
+  { "id": 1002, "customerName": "João Souza", "totalValue": 89.00, "status": "Enviado" },
+  { "id": 1003, "customerName": "Ana Costa", "totalValue": 520.00, "status": "Cancelado" },
+  { "id": 1004, "customerName": "Carlos Oliveira", "totalValue": 175.50, "status": "Pendente" },
+  { "id": 1005, "customerName": "Fernanda Lima", "totalValue": 340.00, "status": "Pendente" },
+  { "id": 1006, "customerName": "Roberto Santos", "totalValue": 62.30, "status": "Enviado" },
+  { "id": 1007, "customerName": "Patrícia Almeida", "totalValue": 899.90, "status": "Pendente" },
+  { "id": 1008, "customerName": "Lucas Ferreira", "totalValue": 150.00, "status": "Cancelado" },
+  { "id": 1009, "customerName": "Juliana Ribeiro", "totalValue": 430.75, "status": "Pendente" },
+  { "id": 1010, "customerName": "Marcos Pereira", "totalValue": 78.00, "status": "Enviado" }
+]
